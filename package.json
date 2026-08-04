@@ -1,0 +1,17 @@
+{
+  "name": "ai-code-writer",
+  "version": "1.0.0",
+  "description": "AI-powered code generation tool with project tree UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "start:port": "PORT=8080 node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["ai", "code-generator", "deepseek"],
+  "author": "",
+  "license": "MIT"
+}
