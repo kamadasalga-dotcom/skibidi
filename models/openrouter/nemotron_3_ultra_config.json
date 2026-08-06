@@ -1,0 +1,42 @@
+{
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "displayName": "Nemotron Ultra 550B",
+  "provider": "NVIDIA",
+  "description": "Most powerful free model, excellent for code generation with 550B parameters",
+  "contextWindow": 32768,
+  "pricing": {
+    "prompt": 0,
+    "completion": 0,
+    "note": "Free tier available"
+  },
+  "capabilities": {
+    "codeGeneration": "excellent",
+    "reasoning": "excellent",
+    "multilingualSupport": true,
+    "functionCalling": false,
+    "streaming": true
+  },
+  "defaultParameters": {
+    "temperature": 0.7,
+    "max_tokens": 8192,
+    "top_p": 0.95,
+    "top_k": 50,
+    "frequency_penalty": 0,
+    "presence_penalty": 0,
+    "stop": null
+  },
+  "recommendedFor": [
+    "Complex code generation",
+    "Multi-file projects",
+    "Algorithm implementation",
+    "Code refactoring",
+    "Architecture design"
+  ],
+  "limitations": [
+    "May have rate limits on free tier",
+    "Response time can vary",
+    "No function calling support"
+  ],
+  "usageNotes": "Optimized for code generation. Best results with detailed prompts and clear requirements.",
+  "lastUpdated": "2024-01-15"
+}

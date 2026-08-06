@@ -1,0 +1,73 @@
+{
+  "fallbackChain": [
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "meta-llama/llama-3.1-405b-instruct",
+    "qwen/qwen-2.5-72b-instruct",
+    "mistralai/mistral-large"
+  ],
+  "models": {
+    "anthropic/claude-3.5-sonnet": {
+      "displayName": "Claude 3.5 Sonnet",
+      "provider": "Anthropic",
+      "contextWindow": 200000,
+      "pricing": { "prompt": 0.003, "completion": 0.015 },
+      "strengths": ["Code understanding", "Complex reasoning", "Long context"],
+      "parameters": { "temperature": 0.7, "max_tokens": 8192 }
+    },
+    "openai/gpt-4-turbo": {
+      "displayName": "GPT-4 Turbo",
+      "provider": "OpenAI",
+      "contextWindow": 128000,
+      "pricing": { "prompt": 0.01, "completion": 0.03 },
+      "strengths": ["Balanced performance", "JSON mode", "Function calling"],
+      "parameters": { "temperature": 0.7, "max_tokens": 4096 }
+    },
+    "google/gemini-pro-1.5": {
+      "displayName": "Gemini Pro 1.5",
+      "provider": "Google",
+      "contextWindow": 1000000,
+      "pricing": { "prompt": 0.00035, "completion": 0.0014 },
+      "strengths": ["Extremely long context", "Multimodal", "Cost-effective"],
+      "parameters": { "temperature": 0.7, "max_tokens": 8192 }
+    },
+    "meta-llama/llama-3.1-405b-instruct": {
+      "displayName": "Llama 3.1 405B",
+      "provider": "Meta",
+      "contextWindow": 32768,
+      "pricing": { "prompt": 0, "completion": 0, "note": "Free/Paid depending on provider" },
+      "strengths": ["Open source", "Strong performance", "Free options"],
+      "parameters": { "temperature": 0.7, "max_tokens": 8192 }
+    },
+    "mistralai/mistral-large": {
+      "displayName": "Mistral Large",
+      "provider": "Mistral AI",
+      "contextWindow": 32768,
+      "pricing": { "prompt": 0.002, "completion": 0.006 },
+      "strengths": ["Fast inference", "Cost-effective", "Good reasoning"],
+      "parameters": { "temperature": 0.7, "max_tokens": 8192 }
+    },
+    "qwen/qwen-2.5-72b-instruct": {
+      "displayName": "Qwen 2.5 72B",
+      "provider": "Alibaba",
+      "contextWindow": 32768,
+      "pricing": { "prompt": 0, "completion": 0, "note": "Free tier available" },
+      "strengths": ["Free tier", "Multilingual", "Good code generation"],
+      "parameters": { "temperature": 0.7, "max_tokens": 8192 }
+    },
+    "deepseek/deepseek-coder": {
+      "displayName": "DeepSeek Coder",
+      "provider": "DeepSeek",
+      "contextWindow": 16384,
+      "pricing": { "prompt": 0.00014, "completion": 0.00028 },
+      "strengths": ["Specialized for code", "Cost-effective", "Fast"],
+      "parameters": { "temperature": 0.3, "max_tokens": 4096 }
+    }
+  },
+  "selectionCriteria": {
+    "code_generation": ["nvidia/nemotron-3-ultra-550b-a55b:free", "deepseek/deepseek-coder", "anthropic/claude-3.5-sonnet"],
+    "long_context": ["google/gemini-pro-1.5", "anthropic/claude-3.5-sonnet"],
+    "cost_effective": ["qwen/qwen-2.5-72b-instruct", "meta-llama/llama-3.1-405b-instruct", "mistralai/mistral-large"],
+    "reasoning": ["anthropic/claude-3.5-sonnet", "openai/gpt-4-turbo", "nvidia/nemotron-3-ultra-550b-a55b:free"],
+    "speed": ["mistralai/mistral-large", "deepseek/deepseek-coder"]
+  }
+}
